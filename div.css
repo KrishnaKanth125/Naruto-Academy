@@ -1,0 +1,211 @@
+
+
+.main {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(246, 45, 1);
+    text-align: center;
+    font-size: 35px;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+    
+}
+
+.main:hover{
+    color: rgba(255, 162, 0, 0.92);
+    transition: 0.3 ease;
+    
+    
+}
+
+.main2 {
+
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(255, 115, 0);
+    text-align: center;
+    font-size: 15px;
+    
+}
+
+.main2:hover{
+
+    color: rgb(246, 45, 1);
+    
+}
+
+
+.img1 {
+
+    display: block;
+    margin: 20px auto;  /* centers horizontally */
+    border-style: groove;
+    border-color: black;
+    cursor: pointer;
+    width: 300px;
+    transition: width 0.3s ease; /* smooth hover effect */
+}
+
+.img1:hover {
+    width: 350px;
+    border-color: rgb(0, 0, 0);
+    border-width: 5px;
+}
+
+
+.div1{
+
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    font-size: 22px;
+    color: rgb(255, 115, 0);
+    margin-bottom: 10px;
+}
+
+.div1 input{
+
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    transition: width 5.0s ease;
+   
+
+}
+
+.div1 input:hover{
+
+    width: 200px;
+
+   
+}
+
+.div1 input::placeholder {
+    text-align: center; 
+            
+}
+
+
+.div2{
+
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    font-size: 22px;
+    color: rgb(255, 115, 0);
+    margin-bottom: 10px;
+}
+
+.div2 input{
+
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    transition: width 5.0s ease;
+    
+
+}
+
+.div2 input:hover{
+
+    width: 200px;
+
+   
+}
+
+.div2 input::placeholder {
+    text-align: center;          
+}
+
+.div3{
+
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    font-size: 22px;
+    color: rgb(255, 115, 0);
+    margin-bottom: 10px;
+}
+
+.div3 input{
+
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    transition: width 5.0s ease;
+    
+
+}
+
+.div3 input:hover{
+
+    width: 200px;
+
+   
+}
+
+.div3 input::placeholder {
+    text-align: center;          
+}
+
+.div4 {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div4 button{
+
+    cursor: pointer;
+    border-radius: 30px;
+    padding-top: 7px;
+    padding-bottom: 5px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color:rgb(246, 45, 1);
+    font-size: 15px;
+    font-weight:700;
+     transition: 0.3s ease, transform 0.3s ease;
+    
+}
+
+.div4 button:hover{
+
+    transform: scale(1.05);
+    border-radius: 25px;
+    padding-top: 10px;
+    padding-bottom: 9px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: 0.3s ease;
+    background-color: rgb(255, 138, 5);
+    font-weight: 800;
+}
+
+.head1{
+
+    color: rgb(0, 45, 158);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.head2{
+    color: rgb(0, 45, 158);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.div5 button{
+    cursor: pointer;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 19px;
+    background-color: rgb(255, 68, 68);
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 20px auto;
+}
+
+.div5 button:hover{
+    background-color: chocolate;
+}

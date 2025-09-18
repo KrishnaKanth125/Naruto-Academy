@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="div.css">
+    <link rel="icon" href="assets/narutologo.png">
+    
+
+    <title class="title1">Naruto Academy Registration</title>
+</head>
+<body class="body1">
+
+
+
+    <h2 class="main">Naruto Academy !</h2>
+
+    <h3 class="main2">Get a Membership at Naruto Academy</h3>
+
+     <!-- Inserting Image -->
+      <input class="img1" type="image" src="assets/g11.png" title="Naruto" >
+      <br>
+
+      
+ <form>
+
+    <div class="div1">
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" Name="Name" placeholder="Enter your name">
+         <br>
+        
+    </div>
+
+
+    <div class="div2">
+        <label for="email"> Email:</label>
+
+        <input type="email" id="email" name="email" placeholder="Enter your mail">
+     
+        <br>
+    
+        
+    </div>
+
+    <div class="div3">
+
+        <label for="Phone Number">Ph No:</label>
+
+        <input type="tel" id="Phone" name="Phone" 
+         placeholder="Enter Your Ph No" pattern="[0-9]{10}" 
+         inputmode="numeric" required aria-required="true" 
+         aria-describedby="phone-error" 
+         onkeypress="restrictAlphabets(event)">
+
+           <span id="phone-error" role="alert"
+              style="display: none;">numbers only.
+           </span>
+
+    </div><br>
+ </form>
+    <div class="div4" > 
+
+        <button type="submit">Submit</button>
+
+    </div>
+
+
+    <div class="div5">
+
+        <h3 class="head1">You Can Watch Naruto in HiAnime for Free</h3>
+
+        <h6 class="head2">Click The Below Buttons To Watch Naruto:Classic & Naruto:Shippuden</h6>
+
+
+        <button class="hianime1" onclick="window.open  ('https:hianime.to/naruto-677?ref=search','_blank')">Naruto: Classic
+        </button>
+
+        <button class="hianime2" onclick="window.open  ('https:hianime.do/naruto-shippuden-355?ref=searchh','_blank')">Naruto: Shippuden
+
+        </button>
+
+    </div>
+
+    <!-- JAVA SCRIPT -->
+
+    <script src="div.js"></script>
+
+
+
+
+</body>
+</html>
